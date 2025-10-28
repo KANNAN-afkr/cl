@@ -1,0 +1,14 @@
+UBUNTU LINUX - CONNECT EC2 AS SSH
+
+
+UBUNTU LINUX 
+
+	sudo su ( root user )
+	apt -get update -y ( to update current os ( image ))
+	apt -get install apache2 -y
+	systemctl enable apache2
+	systemctl start apache2 ( then the server will start running in public ip)
+	cd /var/www/html
+	rm -rf index.html
+	touch index.html
+	nano index.html    // to change that html page, will appear when the server runs

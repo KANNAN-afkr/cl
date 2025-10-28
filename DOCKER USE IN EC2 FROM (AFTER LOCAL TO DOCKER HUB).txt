@@ -1,0 +1,21 @@
+DOCKER USE IN EC2 FROM (AFTER LOCAL TO DOCKER HUB)
+
+First, We have to push local image to online dockerhub repository.
+	-> Inside docker hub, we need to create a repository  and copy the command for pushing, which 		will be shown after creation.
+	-> Inside terminal of from where we are pushing, put command "docker login", 
+		which will display login code and redirect to the authentication page when we press 		enter, we enter the code and confirm there, to get logged in the terminal.
+	-> After login, paste the pushing command that copied earlier, provide a custom tag name 		( must ).
+	-> NOTE : THE IMAGE NAME BUILDED LOCALLY SHOULD BE SAME OF THE REPOSITORY NAME IN DOCKER HUB.
+	
+
+
+After Pushing local image to repository,
+
+while running ec2 instance ( inside aws or using ssh client),
+
+sudo su root/ sudo su  ( promotion to root user)
+sudo yum install docker -y
+systemctl enable docker
+systemctl start docker
+docker pull duresh3043/nginx-sample
+docker run -d -p 80:80 docker-image_name/docker_image_id - will get when we run docker images

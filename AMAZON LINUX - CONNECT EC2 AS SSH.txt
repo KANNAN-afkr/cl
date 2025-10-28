@@ -1,0 +1,14 @@
+AMAZON LINUX - CONNECT EC2 AS SSH
+
+
+AMAZON LINUX 
+
+	sudo su ( root user )
+	yum update -y ( to update current os ( image ))
+	yum install httpd -y
+	systemctl enable httpd
+	systemctl start httpd ( then the server will start running in public ip)
+	cd /var/www/html
+	rm -rf index.html
+	touch index.html
+	nano index.html  // to change that html page, will appear when the server runs
